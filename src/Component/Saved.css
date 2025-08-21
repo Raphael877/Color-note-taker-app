@@ -1,0 +1,15 @@
+.saved{
+  background-color: #483731;
+  border-radius: 8px;
+  padding: 20px;
+  min-height: 80vh;
+  width: 500px;
+}
+.saved-wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 74vh;
+  max-height: 80vh;
+  overflow-y: auto;
+}

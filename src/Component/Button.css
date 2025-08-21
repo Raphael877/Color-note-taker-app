@@ -1,0 +1,11 @@
+button{
+    background-color:#9b4222 ;
+    border: none;
+    border-radius: 20px;
+    padding: 14px 16px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    outline: none;
+}
